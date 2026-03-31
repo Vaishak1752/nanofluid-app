@@ -54,6 +54,11 @@ This project provides an interactive dashboard built using Streamlit and Plotly 
 
 ---
 
+## Dashboard Preview
+
+- <img width="1280" height="710" alt="dashboard" src="https://github.com/user-attachments/assets/5cf4b405-c33f-4d97-9581-17ff7341bcd1" />
+
+
 ## How to Run
 
 ```bash
