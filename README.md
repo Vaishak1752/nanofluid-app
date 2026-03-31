@@ -1,62 +1,101 @@
-# Interactive Nanofluid Heat Transfer Dashboard
+# 📊 Nanofluid Heat Transfer Dashboard
 
-## Overview
-This project presents an interactive dashboard for analyzing nanofluid heat transfer performance. It enables users to explore how temperature, flow velocity, nanoparticle concentration, and material type influence thermal efficiency.
+## 🚀 Overview
 
----
+This project is an interactive data visualization dashboard built using Streamlit and Plotly to explore how nanofluid parameters influence heat transfer performance.
 
-## Problem
-Engineering datasets related to thermal systems are often complex and difficult to interpret. Extracting meaningful insights for decision-making requires interactive exploration rather than static analysis.
+It allows users to:
 
----
-
-## Solution
-This project provides an interactive dashboard built using Streamlit and Plotly that allows users to:
-
-- Adjust system parameters dynamically  
-- Visualize thermal performance trends  
-- Compare nanoparticle materials  
-- Identify optimal configurations  
+* Filter experimental data by nanoparticle type and base fluid
+* Visualize relationships between temperature and heat transfer coefficient
+* Compare average performance across nanoparticle types
+* Inspect detailed data points interactively
 
 ---
 
-## Features
+## 📁 Dataset
 
-- 🔧 **Interactive Controls**
-  - Temperature (°C)
-  - Flow Velocity (m/s)
-  - Volume Fraction (%)
-  - Nanoparticle Type
+The dataset used:
 
-- 📊 **Visualization**
-  - Scatter plot: Temperature vs Heat Transfer Coefficient  
-  - Color-coded by nanoparticle type  
+* `nanofluid_heat_transfer_dataset.csv`
 
-- ⚖️ **Material Comparison**
-  - Average heat transfer coefficient across nanoparticle types  
+### Key Features:
 
-- 🧠 **Decision Support**
-  - Filters dataset based on selected parameters  
-  - Identifies best configuration based on heat transfer coefficient  
-
-- 📋 **Dynamic Data Display**
-  - Shows filtered dataset  
-  - Displays number of matching results  
+* Temperature (°C)
+* Flow Velocity (m/s)
+* Volume (%)
+* Nanoparticle_Type
+* Base_Fluid
+* Heat Transfer Coefficient (W/m²K)
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-- Python  
-- Streamlit  
-- Plotly  
-- Pandas  
+* Python
+* Streamlit
+* Pandas
+* Plotly Express
 
 ---
 
-## Dashboard Preview
+## 🎛️ Features
 
-- <img width="1280" height="710" alt="dashboard" src="https://github.com/user-attachments/assets/5cf4b405-c33f-4d97-9581-17ff7341bcd1" />
+### 1. Sidebar Filters
+
+* Select Nanoparticle Type
+* Select Base Fluid
+
+These filters dynamically update all visualizations in the dashboard.
+
+---
+
+### 2. Scatter Plot
+
+* X-axis: Temperature
+* Y-axis: Heat Transfer Coefficient
+* Interactive point selection
+
+Clicking a point reveals full parameter details for that configuration.
+
+---
+
+### 3. Comparative Bar Chart
+
+* Displays average heat transfer coefficient
+* Grouped by nanoparticle type
+* Filtered by selected base fluid
+
+---
+
+### 4. Data Table and Best Configuration
+
+* Displays filtered dataset
+* Identifies the configuration with the highest heat transfer coefficient
+
+---
+
+## 🧠 Insights
+
+* Compare performance of nanoparticles in different base fluids
+* Understand the effect of temperature on heat transfer
+* Identify optimal configurations for maximum efficiency
+
+---
+
+## 🔧 Future Improvements
+
+* Add machine learning model for prediction
+* Implement optimization for best parameter selection
+* Add advanced visualizations (heatmaps, 3D plots)
+* Deploy the application online
+
+---
+
+## 📌 Conclusion
+
+This dashboard provides a foundation for exploring nanofluid heat transfer data. It can be extended into a predictive and optimization tool for real-world applications.
+
 
 
 ## How to Run
